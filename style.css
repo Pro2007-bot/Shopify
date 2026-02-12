@@ -1,0 +1,436 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(70, 69, 67);
+    margin-bottom: 20px;
+    padding-top: 50px; /* reserve space for fixed header */
+}
+
+nav ul{
+    display: flex;  
+    gap: 15px;
+    margin-right: 20px;
+}
+
+input{
+    text-align: center;
+    padding-top: -20px;
+    padding-right: 80px;
+    padding-left: 80px;
+    font-size: 17.3px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+
+nav{
+    position: fixed;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.143);
+    height: 50px;
+    border-radius: 20px;
+    z-index: 1000;
+}
+
+.icon{
+    height: 33px;
+}
+
+.Log{
+    font-size: 33px;
+    margin-top: 4px;
+    margin-left: 20px;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+button{
+    padding-top: 15px;
+    padding-bottom: 13px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 16px;
+    margin-top: 2px;
+    background-color: rgb(31, 87, 136);
+    outline: none;
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(36, 82, 122);
+    color: rgb(206, 200, 200);
+}
+
+.welcome-message{
+    text-align: center;
+    font-size: 90px;
+    color: rgb(12, 12, 12);
+    margin-top: 20px;
+    word-spacing: 20px;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.welcome-message:hover{
+    color: rgb(20, 19, 19);
+}
+
+.welcome-message{
+   border-bottom: 5px solid;
+   border-image: linear-gradient(to right, rgba(31, 87, 136, 0.464), rgba(206, 200, 200, 0.412)) 1;
+   padding-bottom: 17px;
+   text-decoration: none;
+}
+.shopping-icon{
+   width: 80px;
+   height: 80px;
+   margin-left: -10px;
+   vertical-align: middle;
+}
+
+.card_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card{
+    width: 300px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgb(0, 0, 0, 0.2);
+    margin: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+}
+
+.card_content{
+    padding: 16px;
+}
+
+.card_content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.card_content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.card_content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+.card_content .btn:hover{
+    background-color: red;
+}
+
+footer{
+    background-color: #16191cb6;
+    width: 95%;
+    height: 150px;
+    border-radius: 30px;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+}
+
+footer img{
+    margin: 10px;
+}
+
+.contact1{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 27px;
+    background-color: white;
+}
+
+.contact1:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+.contact2{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 7px;
+    background-color: white;
+}
+
+.contact2:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+.contact3{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 7px;
+    background-color: white;
+}
+
+.contact3:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+.contact4{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 7px;
+    background-color: white;
+}
+
+.contact4:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+.contact5{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 7px;
+    background-color: white;
+}
+
+.contact5:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+.contact6{
+    height: 70px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-top: 7px;
+    background-color: white;
+}
+
+.contact6:hover{
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 912px){
+    .welcome-message{
+        font-size: 70px;
+    }
+    .card{
+        width: 200px;
+    }
+    .contact{
+        height: 60px;
+        margin-top: 10px;
+    }
+    footer{
+        height: 120px;
+    }
+}
+
+@media (max-width: 738px){
+    .welcome-message{
+        font-size: 59px;
+    }
+    input{
+        width: 199px;
+        font-size: 15px;
+    }
+    .About_Us{
+        display: none;
+    }
+}
+
+@media (max-width: 712px){
+    .card{
+        width: 190px;
+    }
+    .contact{
+        height: 50px;
+    }
+    footer{
+        height: 110px;
+    }
+}
+
+@media (max-width: 738px){
+    .welcome-message{
+        font-size: 55px;
+    }
+    .card{
+        width: 160px;
+    }
+    .Log{
+        font-size: 25px;
+    }
+    .icon{
+        height: 26px;
+    }
+}
+
+@media (max-width: 578px){
+    .welcome-message{
+        font-size: 59px;
+    }
+    .card{
+        width: 230px;
+    }
+}
+
+@media (max-width: 530px){
+    .welcome-message{
+        font-size: 52px;
+    }
+    .card{
+        width: 200px;
+    }
+}
+
+@media (max-width: 478px){
+    .welcome-message{
+        font-size: 52px;
+    }
+    .card{
+        width: 190px;
+    }
+    .contact{
+        height: 40px;
+    }
+    footer{
+        height: 100px;
+    }
+}
+
+@media (max-width: 474px){
+    .welcome-message{
+        font-size: 40px;
+    }
+    .welcome-message img{
+        display: none;
+    }
+    input{
+        margin-left: -50px;
+    }
+}
+
+@media (max-width: 456px){
+    .welcome-message{
+        font-size: 40px;
+    }
+    .welcome-message img{
+        display: none;
+    }
+    input{
+        margin-left: 0px;
+    }
+    .card{
+        width: 170px;
+    }
+}
+
+@media (max-width: 418px){
+    .welcome-message{
+        font-size: 40px;
+    }
+    .welcome-message img{
+        display: none;
+    }
+    .Log img{
+        display: none;
+    }
+    input{
+        margin-left: 0px;
+    }
+    .card{
+        width: 150px;
+    }
+    .Log{
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 418px){
+    .welcome-message{
+        font-size: 40px;
+    }
+    .welcome-message img{
+        display: none;
+    }
+    .Log img{
+        display: none;
+    }
+    input{
+        margin-left: 0px;
+    }
+    .card{
+        width: 300px;
+    }
+    .Log{
+        display: none;
+    }
+    .contact{
+        height: 35px;
+    }
+}
+
+@media (max-width: 418px){
+    .welcome-message{
+        font-size: 35px;
+    }
+    .contact{
+        height: 28px;
+    }
+}
+
+@media (max-width: 340px){
+    .welcome-message{
+        font-size: 33px;
+    }
+    .contact{
+        height: 28px;
+    }
+}
